@@ -1,0 +1,112 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:jasper-software:jasper:*:*:*:*:*:*:*:*",
+      "reason": "github jasper-software/jasper"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:jasper:jasper:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cmake",
+      "gcc",
+      "gcc-c++",
+      "pkgconfig(libjpeg)"
+    ],
+    "Provides": [
+      "jasper-libs = 4.2.8-1",
+      "jasper-utils = 4.2.8-1"
+    ],
+    "Requires": [
+      "jasper(x86-64) = 4.2.8-1",
+      "jasper-libs(x86-64) = 4.2.8-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/jasper@4.2.8-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2cd02cdf3712f33890a343f3ab58cb90a8915cc2d37ee3c6462d9db80afa5843",
+  "metadata_format": 2,
+  "package_dir": "jasper",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/jasper.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "jasper-version-4.2.8.tar.gz",
+        "gost12": "a98b8390f629bec9fdc2b3702ef8c443f201bd022a4685cd0ecd870070870f0d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "jasper-version-4.2.8.tar.gz",
+        "remote_url": "https://github.com/jasper-software/jasper/archive/version-4.2.8/jasper-version-4.2.8.tar.gz",
+        "sha256": "987e8c8b4afcff87553833b6f0fa255b5556a0ecc617b45ee1882e10c1b5ec14",
+        "size": 1989309,
+        "token": "https://github.com/jasper-software/jasper/archive/version-4.2.8/jasper-version-4.2.8.tar.gz",
+        "wanted": "jasper-version-4.2.8.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.2.8-1",
+    "gost12": "b32ea4ccfd97c946b6640f8f242b89ff4d26aa61e7f691e2b47c8c1a7ce0c55c",
+    "license": "JasPer-2.0",
+    "name_tag": "jasper",
+    "preprocessed_sha256": "ca6984539257e45669c4951ad8641b497743a46ab6ab8702f9a94a7bf82baa8d",
+    "release": "1",
+    "sha256": "99693eed24139f8f61e9a303b363f6c92dd62b3aaedcb862acc070653a41433f",
+    "summary": "JPEG-2000 codec implementation",
+    "url": "https://github.com/jasper-software/jasper",
+    "version": "4.2.8"
+  },
+  "upstream_hints": {
+    "github": [
+      "jasper-software/jasper"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
