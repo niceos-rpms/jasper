@@ -1,7 +1,7 @@
 %bcond_without tests
 
 Name:           jasper
-Version:        4.2.8
+Version:        4.2.9
 Release:        1%{?dist}
 Summary:        JPEG-2000 codec implementation
 Summary(ru):    Реализация кодека JPEG-2000
@@ -109,5 +109,14 @@ Additional utilities shipped with JasPer.
 %{_mandir}/man1/*
 
 %changelog
+* Sat May 09 2026 NiceOS Team <support@niceos.ru> - 4.2.9-1
+- EN: Update jasper to 4.2.9.
+Upstream fixes a JP2 encoder bug that could handle opacity components incorrectly in some cases.
+No ABI, CLI, or dependency changes were identified in the upstream release notes or compare page.
+- RU: Обновление jasper до 4.2.9.
+Upstream исправляет ошибку JP2 encoder, из-за которой в некоторых случаях некорректно обрабатывались компоненты opacity.
+По release notes и compare page не выявлено изменений ABI, CLI или зависимостей.
+
+
 * Mon Jan 12 2026 NiceOS Team <niceos@ncsgp.ru> - 4.2.8-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
