@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:jasper-version-4.2.9.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "jasper",
     "package_fields": {
@@ -10,8 +16,8 @@
       },
       "evr": {
         "changed": false,
-        "new": "4.2.8-1",
-        "old": "4.2.8-1"
+        "new": "4.2.9-1",
+        "old": "4.2.9-1"
       },
       "name": {
         "changed": false,
@@ -24,28 +30,30 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "4.2.8",
+        "changed": true,
+        "new": "4.2.9",
         "old": "4.2.8"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "jasper-version-4.2.9.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "jasper-version-4.2.8.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "99693eed24139f8f61e9a303b363f6c92dd62b3aaedcb862acc070653a41433f",
+      "changed_vs_lock": true,
+      "dst_sha256": "1b27ad74eb6c06ca1ba08c662b27be80fc56b94ce61dde8b2e63f05acec58391",
       "exists_in_core": true,
-      "new_sha256": "99693eed24139f8f61e9a303b363f6c92dd62b3aaedcb862acc070653a41433f",
+      "new_sha256": "1b27ad74eb6c06ca1ba08c662b27be80fc56b94ce61dde8b2e63f05acec58391",
       "old_lock_sha256": "99693eed24139f8f61e9a303b363f6c92dd62b3aaedcb862acc070653a41433f"
     },
     "spec_file": "jasper.spec",
@@ -59,5 +67,5 @@
   },
   "mode": "update",
   "package": "jasper",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260509T204805Z"
 }

@@ -19,12 +19,12 @@
       "pkgconfig(libjpeg)"
     ],
     "Provides": [
-      "jasper-libs = 4.2.8-1",
-      "jasper-utils = 4.2.8-1"
+      "jasper-libs = 4.2.9-1",
+      "jasper-utils = 4.2.9-1"
     ],
     "Requires": [
-      "jasper(x86-64) = 4.2.8-1",
-      "jasper-libs(x86-64) = 4.2.8-1"
+      "jasper(x86-64) = 4.2.9-1",
+      "jasper-libs(x86-64) = 4.2.9-1"
     ]
   },
   "generator": {
@@ -33,7 +33,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/jasper@4.2.8-1"
+    "purl_rpm": "pkg:rpm/jasper@4.2.9-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -43,13 +43,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "2cd02cdf3712f33890a343f3ab58cb90a8915cc2d37ee3c6462d9db80afa5843",
+  "lock_sha256": "a28245330c0688273d25f328a8bc1298cecdb4173e7daf4c70ea6ed0348c88c2",
   "metadata_format": 2,
   "package_dir": "jasper",
   "package_dir_policy": "spec-basename",
@@ -71,16 +71,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "jasper-version-4.2.8.tar.gz",
-        "gost12": "a98b8390f629bec9fdc2b3702ef8c443f201bd022a4685cd0ecd870070870f0d",
+        "dst_name": "jasper-version-4.2.9.tar.gz",
+        "gost12": "45d5400a65821c32eaded30e986557e2e4d352fd947c623536d29ab2e8cb6294",
         "index": 0,
         "kind": "Source",
-        "pool_path": "jasper-version-4.2.8.tar.gz",
-        "remote_url": "https://github.com/jasper-software/jasper/archive/version-4.2.8/jasper-version-4.2.8.tar.gz",
-        "sha256": "987e8c8b4afcff87553833b6f0fa255b5556a0ecc617b45ee1882e10c1b5ec14",
-        "size": 1989309,
-        "token": "https://github.com/jasper-software/jasper/archive/version-4.2.8/jasper-version-4.2.8.tar.gz",
-        "wanted": "jasper-version-4.2.8.tar.gz"
+        "pool_path": "jasper-version-4.2.9.tar.gz",
+        "remote_url": "https://github.com/jasper-software/jasper/archive/version-4.2.9/jasper-version-4.2.9.tar.gz",
+        "sha256": "b0e5af6b54c274b9670c7e32ddbf6c802d88c896062d760267695dd0aa7014ff",
+        "size": 2004456,
+        "token": "https://github.com/jasper-software/jasper/archive/version-4.2.9/jasper-version-4.2.9.tar.gz",
+        "wanted": "jasper-version-4.2.9.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -89,16 +89,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "4.2.8-1",
-    "gost12": "b32ea4ccfd97c946b6640f8f242b89ff4d26aa61e7f691e2b47c8c1a7ce0c55c",
+    "evr": "4.2.9-1",
+    "gost12": "74d4e01cc1313e083877554f805c8d4b77eb066931e32b2268595b1ef4097e33",
     "license": "JasPer-2.0",
     "name_tag": "jasper",
-    "preprocessed_sha256": "ca6984539257e45669c4951ad8641b497743a46ab6ab8702f9a94a7bf82baa8d",
+    "preprocessed_sha256": "de222be6e83fc915e74d55b2f7dad1a8f22e46ca7e2dd7f5dc01fdcec5aab336",
     "release": "1",
-    "sha256": "99693eed24139f8f61e9a303b363f6c92dd62b3aaedcb862acc070653a41433f",
+    "sha256": "1b27ad74eb6c06ca1ba08c662b27be80fc56b94ce61dde8b2e63f05acec58391",
     "summary": "JPEG-2000 codec implementation",
     "url": "https://github.com/jasper-software/jasper",
-    "version": "4.2.8"
+    "version": "4.2.9"
   },
   "upstream_hints": {
     "github": [

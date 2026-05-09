@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "4.2.8-1"
+          "value": "4.2.9-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "99693eed24139f8f61e9a303b363f6c92dd62b3aaedcb862acc070653a41433f"
+          "value": "1b27ad74eb6c06ca1ba08c662b27be80fc56b94ce61dde8b2e63f05acec58391"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "2cd02cdf3712f33890a343f3ab58cb90a8915cc2d37ee3c6462d9db80afa5843"
+          "value": "a28245330c0688273d25f328a8bc1298cecdb4173e7daf4c70ea6ed0348c88c2"
         }
       ],
-      "purl": "pkg:rpm/jasper@4.2.8-1",
+      "purl": "pkg:rpm/jasper@4.2.9-1",
       "type": "library",
-      "version": "4.2.8-1"
+      "version": "4.2.9-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "987e8c8b4afcff87553833b6f0fa255b5556a0ecc617b45ee1882e10c1b5ec14"
+          "content": "b0e5af6b54c274b9670c7e32ddbf6c802d88c896062d760267695dd0aa7014ff"
         }
       ],
-      "name": "jasper-version-4.2.8.tar.gz",
+      "name": "jasper-version-4.2.9.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/jasper-software/jasper/archive/version-4.2.8/jasper-version-4.2.8.tar.gz"
+          "value": "https://github.com/jasper-software/jasper/archive/version-4.2.9/jasper-version-4.2.9.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "jasper-version-4.2.8.tar.gz"
+          "value": "jasper-version-4.2.9.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "4.2.8-1"
+          "value": "4.2.9-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "99693eed24139f8f61e9a303b363f6c92dd62b3aaedcb862acc070653a41433f"
+          "value": "1b27ad74eb6c06ca1ba08c662b27be80fc56b94ce61dde8b2e63f05acec58391"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "2cd02cdf3712f33890a343f3ab58cb90a8915cc2d37ee3c6462d9db80afa5843"
+          "value": "a28245330c0688273d25f328a8bc1298cecdb4173e7daf4c70ea6ed0348c88c2"
         }
       ],
-      "purl": "pkg:rpm/jasper@4.2.8-1",
+      "purl": "pkg:rpm/jasper@4.2.9-1",
       "type": "library",
-      "version": "4.2.8-1"
+      "version": "4.2.9-1"
     },
     "tools": [
       {
