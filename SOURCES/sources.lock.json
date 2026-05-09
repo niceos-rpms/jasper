@@ -23,7 +23,7 @@
     "dir": "jasper",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "4.2.8-1",
+    "evr": "4.2.9-1",
     "name": "jasper",
     "release": "1",
     "version": "4.2.8"
